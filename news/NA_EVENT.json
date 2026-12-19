@@ -1,5 +1,137 @@
 [
   {
+    "id": "NA_EVENT_10986",
+    "region": "NA",
+    "category": "EVENT",
+    "title": "Holiday Spirit in Velia!",
+    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10986&countryType=en-US",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/17/s7ef5pjgwnfg1xqf20261217100013491.400x225.jpg",
+    "publishedAt": "2026-12-19",
+    "crawledAt": "2026-12-19T13:52:51Z",
+    "isMajor": false,
+    "deadline": "2027-01-01"
+  },
+  {
+    "id": "NA_EVENT_10985",
+    "region": "NA",
+    "category": "EVENT",
+    "title": "[Agent Awakening] Daily Twitch Drops",
+    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10985&countryType=en-US",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/17/mpbqigsj9mytn9vv20261217095800551.400x225.jpg",
+    "publishedAt": "2026-12-19",
+    "crawledAt": "2026-12-19T13:52:51Z",
+    "isMajor": false,
+    "deadline": "2027-01-02"
+  },
+  {
+    "id": "NA_EVENT_10984",
+    "region": "NA",
+    "category": "EVENT",
+    "title": "[Calpheon Ball Gift] Twilight of the End",
+    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10984&countryType=en-US",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/17/2e0awdfs7y4givse20261217094717133.400x225.jpg",
+    "publishedAt": "2026-12-19",
+    "crawledAt": "2026-12-19T13:52:51Z",
+    "isMajor": false,
+    "deadline": "2027-07-24"
+  },
+  {
+    "id": "NA_EVENT_10983",
+    "region": "NA",
+    "category": "EVENT",
+    "title": "[Agent Awakening] Special Furniture",
+    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10983&countryType=en-US",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/17/2korninonomh2jkw20261217094516551.400x225.jpg",
+    "publishedAt": "2026-12-19",
+    "crawledAt": "2026-12-19T13:52:51Z",
+    "isMajor": false,
+    "deadline": "2027-01-15"
+  },
+  {
+    "id": "NA_EVENT_10982",
+    "region": "NA",
+    "category": "EVENT",
+    "title": "[Agent Awakening] Grim Reaper's Trial",
+    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10982&countryType=en-US",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/17/s2wx7arhlwdgd9v420261217093924965.400x225.jpg",
+    "publishedAt": "2026-12-19",
+    "crawledAt": "2026-12-19T13:52:51Z",
+    "isMajor": false,
+    "deadline": "2027-01-15"
+  },
+  {
+    "id": "NA_EVENT_10981",
+    "region": "NA",
+    "category": "EVENT",
+    "title": "BOOST UP! Calpheon Ball Hot Time",
+    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10981&countryType=en-US",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/17/0nj6lv7hilmw9vwo20261217093622397.400x225.jpg",
+    "publishedAt": "2026-12-19",
+    "crawledAt": "2026-12-19T13:52:51Z",
+    "isMajor": false,
+    "deadline": "2027-01-01"
+  },
+  {
+    "id": "NA_EVENT_10980",
+    "region": "NA",
+    "category": "EVENT",
+    "title": "[New/Returning] Join Guild, Get Gift",
+    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10980&countryType=en-US",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/17/xlhz07fxkaggm12p20261217093345041.400x225.jpg",
+    "publishedAt": "2026-12-19",
+    "crawledAt": "2026-12-19T13:52:51Z",
+    "isMajor": false,
+    "deadline": "2027-01-21"
+  },
+  {
+    "id": "NA_EVENT_10979",
+    "region": "NA",
+    "category": "EVENT",
+    "title": "[New/Returning] Welcome Rewards",
+    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10979&countryType=en-US",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/17/41ducre565lg1xdu20261217093128314.400x225.jpg",
+    "publishedAt": "2026-12-19",
+    "crawledAt": "2026-12-19T13:52:51Z",
+    "isMajor": false,
+    "deadline": "2027-07-02"
+  },
+  {
+    "id": "NA_EVENT_10978",
+    "region": "NA",
+    "category": "EVENT",
+    "title": "Gifting is back for the Winter Holidays!",
+    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10978&countryType=en-US",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/17/xswwbk1h9o251jdb20261217092712646.400x225.jpg",
+    "publishedAt": "2026-12-19",
+    "crawledAt": "2026-12-19T13:52:51Z",
+    "isMajor": false,
+    "deadline": "2027-01-08"
+  },
+  {
+    "id": "NA_EVENT_10976",
+    "region": "NA",
+    "category": "EVENT",
+    "title": "[Winter Sale] Packages and Bundles Sale",
+    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10976&countryType=en-US",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/17/lw0b7cq1dx3h6vlw20261217092338057.400x225.jpg",
+    "publishedAt": "2026-12-19",
+    "crawledAt": "2026-12-19T13:52:51Z",
+    "isMajor": false,
+    "deadline": "2027-01-22"
+  },
+  {
+    "id": "NA_EVENT_10894",
+    "region": "NA",
+    "category": "EVENT",
+    "title": "Gannicus’s Trail",
+    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10894&countryType=en-US",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/04/g7v3ampvhahof4qy20261204014957064.400x225.jpg",
+    "publishedAt": "2026-12-19",
+    "crawledAt": "2026-12-19T13:52:51Z",
+    "isMajor": false,
+    "deadline": "2027-01-01"
+  },
+  {
     "id": "NA_EVENT_10948",
     "region": "NA",
     "category": "EVENT",
@@ -7,9 +139,9 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10948&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/12/dhrjcwo7ak4sguam20261212090518336.400x225.jpg",
     "publishedAt": "2026-12-13",
-    "crawledAt": "2026-12-14T05:27:01Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
-    "deadline": "2026-12-14"
+    "deadline": "2027-02-25"
   },
   {
     "id": "NA_EVENT_10941",
@@ -19,9 +151,9 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10941&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/12/brlh9q1tn6nsx5tl20261212094154466.400x225.jpg",
     "publishedAt": "2026-12-13",
-    "crawledAt": "2026-12-14T05:27:01Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
-    "deadline": "2026-12-16"
+    "deadline": "2026-12-21"
   },
   {
     "id": "NA_EVENT_10929",
@@ -31,7 +163,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10929&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/10/1ty0fgi3t1kuru5720261210092849039.400x225.jpg",
     "publishedAt": "2026-12-13",
-    "crawledAt": "2026-12-14T05:27:01Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": "2026-12-25"
   },
@@ -43,45 +175,9 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10928&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/10/2p3u7dkjo9f5e8vp20261210092632464.400x225.jpg",
     "publishedAt": "2026-12-13",
-    "crawledAt": "2026-12-14T05:27:01Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": "2027-01-29"
-  },
-  {
-    "id": "NA_EVENT_10897",
-    "region": "NA",
-    "category": "EVENT",
-    "title": "Calpheon Ball Watch Party",
-    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10897&countryType=en-US",
-    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/10/du8304oo6z8p3dbj20261210092128879.400x225.jpg",
-    "publishedAt": "2026-12-13",
-    "crawledAt": "2026-12-14T05:27:01Z",
-    "isMajor": false,
-    "deadline": "2026-12-17"
-  },
-  {
-    "id": "NA_EVENT_10889",
-    "region": "NA",
-    "category": "EVENT",
-    "title": "Sweep Away the Old Year!",
-    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10889&countryType=en-US",
-    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/03/cmw0wd136mygidzf20261203094252931.400x225.jpg",
-    "publishedAt": "2026-12-13",
-    "crawledAt": "2026-12-14T05:27:01Z",
-    "isMajor": false,
-    "deadline": "2026-12-18"
-  },
-  {
-    "id": "NA_EVENT_10887",
-    "region": "NA",
-    "category": "EVENT",
-    "title": "Pre-Ball Login Rewards",
-    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10887&countryType=en-US",
-    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/03/ln7yqf5q39jv1jg620261203093923763.400x225.jpg",
-    "publishedAt": "2026-12-13",
-    "crawledAt": "2026-12-14T05:27:01Z",
-    "isMajor": false,
-    "deadline": "2026-12-18"
   },
   {
     "id": "NA_EVENT_10862",
@@ -91,21 +187,9 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10862&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/11/26/9g684075me91gsoy20261126090710507.400x225.jpg",
     "publishedAt": "2026-12-13",
-    "crawledAt": "2026-12-14T05:27:01Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": "2027-01-01"
-  },
-  {
-    "id": "NA_EVENT_10836",
-    "region": "NA",
-    "category": "EVENT",
-    "title": "[New/Returning] Welcome Essentials!",
-    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10836&countryType=en-US",
-    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/11/19/hkh60uykvbswu9ns20261119091514335.400x225.jpg",
-    "publishedAt": "2026-12-13",
-    "crawledAt": "2026-12-14T05:27:01Z",
-    "isMajor": false,
-    "deadline": "2026-12-17"
   },
   {
     "id": "NA_EVENT_10477",
@@ -115,9 +199,9 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10477&countryType=en-US",
     "thumbnail": "https://s1.pearlcdn.com/NAEU/Upload/thumbnail/2026/DQ3VWWFAIBA70CWU20260820102828716.400x225.jpg",
     "publishedAt": "2026-08-20",
-    "crawledAt": "2026-12-14T05:27:01Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
-    "deadline": "2026-12-18"
+    "deadline": "2026-12-23"
   },
   {
     "id": "NA_EVENT_10400",
@@ -127,9 +211,9 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10400&countryType=en-US",
     "thumbnail": "https://s1.pearlcdn.com/NAEU/Upload/thumbnail/2026/7DEDYK4DYTMRYT2P20260730104645257.400x225.jpg",
     "publishedAt": "2026-07-30",
-    "crawledAt": "2026-12-14T05:27:01Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
-    "deadline": "2026-12-20"
+    "deadline": "2026-12-25"
   },
   {
     "id": "NA_EVENT_9633",
@@ -139,7 +223,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=9633&countryType=en-US",
     "thumbnail": "https://s1.pearlcdn.com/NAEU/Upload/thumbnail/2026/LGNAU0PYAPMTHLQP20260129110555496.400x225.jpg",
     "publishedAt": "2026-07-17",
-    "crawledAt": "2026-12-14T05:27:01Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": "2027-01-01"
   },
@@ -151,7 +235,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=9527&countryType=en-US",
     "thumbnail": "https://s1.pearlcdn.com/NAEU/Upload/thumbnail/2025/VYBM9AKMU35TA7E720251231101728018.400x225.jpg",
     "publishedAt": "2026-07-17",
-    "crawledAt": "2026-12-14T05:27:01Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": "2027-01-01"
   },
@@ -163,9 +247,9 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=6455&countryType=en-US",
     "thumbnail": "https://s1.pearlcdn.com/NAEU/Upload/thumbnail/2024/S8LIGKVTTOH2N0OR20240112163524389.400x225.jpg",
     "publishedAt": "2026-07-17",
-    "crawledAt": "2026-12-14T05:27:01Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
-    "deadline": "2026-12-15"
+    "deadline": "2026-12-20"
   },
   {
     "id": "NA_EVENT_5878",
@@ -175,9 +259,9 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=5878&countryType=en-US",
     "thumbnail": "https://s1.pearlcdn.com/NAEU/Upload/thumbnail/2023/LEXHZR0J7PE5O3K420230906095516052.400x225.jpg",
     "publishedAt": "2026-07-17",
-    "crawledAt": "2026-12-14T05:27:01Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
-    "deadline": "2026-12-16"
+    "deadline": "2026-12-21"
   },
   {
     "id": "NA_EVENT_5073",
@@ -187,9 +271,9 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=5073&countryType=en-US",
     "thumbnail": "https://s1.pearlcdn.com/NAEU/Upload/thumbnail/2023/C9D9CT0CVSCRWYSV20230329095750394.400x225.png",
     "publishedAt": "2026-07-17",
-    "crawledAt": "2026-12-14T05:27:01Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
-    "deadline": "2026-12-16"
+    "deadline": "2026-12-21"
   },
   {
     "id": "NA_EVENT_2276",
@@ -199,8 +283,8 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=2276&countryType=en-US",
     "thumbnail": "https://s1.pearlcdn.com/NAEU/Upload/thumbnail/2021/DPKV7PGYDYY5LHKA20211213110117765.400x225.jpg",
     "publishedAt": "2026-07-17",
-    "crawledAt": "2026-12-14T05:27:01Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
-    "deadline": "2026-12-15"
+    "deadline": "2026-12-20"
   }
 ]

@@ -1,5 +1,29 @@
 [
   {
+    "id": "NA_UPDATE_10998",
+    "region": "NA",
+    "category": "UPDATE",
+    "title": "[Security Module] Update Details - December 18, 2026",
+    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10998&countryType=en-US",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/18/gzxy3i014fm2rli920261218015221587.400x225.jpg",
+    "publishedAt": "2026-12-18",
+    "crawledAt": "2026-12-19T13:52:51Z",
+    "isMajor": false,
+    "deadline": null
+  },
+  {
+    "id": "NA_UPDATE_10989",
+    "region": "NA",
+    "category": "UPDATE",
+    "title": "Patch Notes - December 17, 2026",
+    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10989&countryType=en-US",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/17/5ojne5x35l8uyzzu20261217110722615.400x225.jpg",
+    "publishedAt": "2026-12-17",
+    "crawledAt": "2026-12-19T13:52:51Z",
+    "isMajor": true,
+    "deadline": null
+  },
+  {
     "id": "NA_UPDATE_10935",
     "region": "NA",
     "category": "UPDATE",
@@ -7,7 +31,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10935&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/11/zmsm2y3qwwtxpgnq20261211014045784.400x225.jpg",
     "publishedAt": "2026-12-11",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": null
   },
@@ -19,7 +43,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10932&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/10/6wy3zr64qa4ql4bn20261210125316153.400x225.png",
     "publishedAt": "2026-12-10",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": null
   },
@@ -31,7 +55,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10931&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/10/36z2l04ilkjnxvlr20261210102600830.400x225.jpg",
     "publishedAt": "2026-12-10",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": true,
     "deadline": null
   },
@@ -43,7 +67,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10893&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/04/tlblqhoqnlehi6cw20261204013030406.400x225.jpg",
     "publishedAt": "2026-12-04",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": null
   },
@@ -55,7 +79,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10890&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/12/03/l992apjs3e1489qt20261203100525182.400x225.jpg",
     "publishedAt": "2026-12-03",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": true,
     "deadline": null
   },
@@ -67,7 +91,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10870&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/11/27/lc2393rui5zkd4hq20261127075538543.400x225.jpg",
     "publishedAt": "2026-11-27",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": null
   },
@@ -79,7 +103,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10869&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/11/26/exiegqt6s9322lnp20261126110900859.400x225.jpg",
     "publishedAt": "2026-11-26",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": true,
     "deadline": null
   },
@@ -91,7 +115,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10847&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/11/20/oqqrrzdne2nhkd0u20261120111122435.400x225.jpg",
     "publishedAt": "2026-11-20",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": null
   },
@@ -103,7 +127,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10844&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/11/19/e7b2zuu74bagu5dx20261119103036396.400x225.jpg",
     "publishedAt": "2026-11-19",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": true,
     "deadline": null
   },
@@ -115,7 +139,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10822&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/11/13/e4yox81b190s7k2y20261113110452423.400x225.jpg",
     "publishedAt": "2026-11-13",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": null
   },
@@ -127,7 +151,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10812&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/11/12/rn9aef7sz60021ab20261112095828180.400x225.jpg",
     "publishedAt": "2026-11-12",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": true,
     "deadline": null
   },
@@ -139,7 +163,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10782&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/11/05/o0js2c04erttsm8920261105101444127.400x225.jpg",
     "publishedAt": "2026-11-09",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": null
   },
@@ -151,7 +175,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10780&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/11/05/wfbg5bqsdtiqj1du20261105094250852.400x225.jpg",
     "publishedAt": "2026-11-05",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": true,
     "deadline": null
   },
@@ -163,7 +187,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10756&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/10/30/0u3pt5y6ef3l140420261030082554730.400x225.jpg",
     "publishedAt": "2026-10-30",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": null
   },
@@ -175,7 +199,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10755&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/10/30/unajywfxg47ef2c620261030081010350.400x225.jpg",
     "publishedAt": "2026-10-30",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": null
   },
@@ -187,7 +211,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10753&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/10/29/h02xcfjtd5oxw3kd20261029110443739.400x225.png",
     "publishedAt": "2026-10-29",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": true,
     "deadline": null
   },
@@ -199,7 +223,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10739&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/10/23/e3emhf4w6zmp7uj920261023094211711.400x225.jpg",
     "publishedAt": "2026-10-22",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": null
   },
@@ -211,7 +235,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10726&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/10/22/f9o0ecjymb0dmwoz20261022094044064.400x225.jpg",
     "publishedAt": "2026-10-22",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": true,
     "deadline": null
   },
@@ -223,7 +247,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10699&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/10/15/bhiypokdq57ihx3w20261015085630393.400x225.jpg",
     "publishedAt": "2026-10-15",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": true,
     "deadline": null
   },
@@ -235,7 +259,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10685&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/10/13/28fq6wups1vc61ns20261013092358293.400x225.jpg",
     "publishedAt": "2026-10-13",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": null
   },
@@ -247,7 +271,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10678&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/10/08/vjysfyi467p0iqyz20261008101026456.400x225.jpg",
     "publishedAt": "2026-10-08",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": true,
     "deadline": null
   },
@@ -259,31 +283,7 @@
     "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10661&countryType=en-US",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/10/01/aiqnee70b1b0z32o20261001090610053.400x225.jpg",
     "publishedAt": "2026-10-06",
-    "crawledAt": "2026-12-13T14:10:49Z",
-    "isMajor": false,
-    "deadline": null
-  },
-  {
-    "id": "NA_UPDATE_10645",
-    "region": "NA",
-    "category": "UPDATE",
-    "title": "Web Update Details - Update Details - Sep 29, 2026",
-    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10645&countryType=en-US",
-    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/09/29/vjdi47szh7p0u7ee20260929073403793.400x225.jpg",
-    "publishedAt": "2026-09-29",
-    "crawledAt": "2026-12-13T14:10:49Z",
-    "isMajor": false,
-    "deadline": null
-  },
-  {
-    "id": "NA_UPDATE_10644",
-    "region": "NA",
-    "category": "UPDATE",
-    "title": "[Security Module] Update Details - September 28, 2026",
-    "url": "https://www.naeu.playblackdesert.com/News/Notice/Detail?groupContentNo=10644&countryType=en-US",
-    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_naeu/thumbnail/2026/09/28/3mkyr1aq1s4zreml20260928074625609.400x225.jpg",
-    "publishedAt": "2026-09-28",
-    "crawledAt": "2026-12-13T14:10:49Z",
+    "crawledAt": "2026-12-19T13:52:51Z",
     "isMajor": false,
     "deadline": null
   }
