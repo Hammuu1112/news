@@ -1,5 +1,17 @@
 [
   {
+    "id": "KR_EVENT_16780",
+    "region": "KR",
+    "category": "EVENT",
+    "title": "[길드 지원] 새로운 길드원과 함께, 길드에 활력을!",
+    "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16780&countryType=ko-KR",
+    "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/24/2pc3dmgozdphhn2a20261224133756883.400x225.jpg",
+    "publishedAt": "2026-12-24",
+    "crawledAt": "2026-12-24T07:04:42Z",
+    "isMajor": false,
+    "deadline": "2027-02-04"
+  },
+  {
     "id": "KR_EVENT_16774",
     "region": "KR",
     "category": "EVENT",
@@ -7,9 +19,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16774&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/22/4qh155rqcm16103y20261222200806240.400x225.png",
     "publishedAt": "2026-12-23",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2026-12-25"
+    "deadline": "2026-12-26"
   },
   {
     "id": "KR_EVENT_16773",
@@ -19,9 +31,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16773&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/22/0cmpdvbvhberj98j20261222200240971.400x225.jpg",
     "publishedAt": "2026-12-23",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-01-06"
+    "deadline": "2027-01-07"
   },
   {
     "id": "KR_EVENT_16772",
@@ -31,9 +43,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16772&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/22/kxwnifzaxykb8t6h20261222195612356.400x225.jpg",
     "publishedAt": "2026-12-23",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-02-17"
+    "deadline": "2027-02-18"
   },
   {
     "id": "KR_EVENT_16771",
@@ -43,9 +55,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16771&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/22/it1wnozkum0m3sx720261222195516126.400x225.jpg",
     "publishedAt": "2026-12-23",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-01-20"
+    "deadline": "2027-01-21"
   },
   {
     "id": "KR_EVENT_16770",
@@ -55,9 +67,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16770&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/22/0f0mas50s5us3dki20261222195428734.400x225.jpg",
     "publishedAt": "2026-12-23",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2026-12-30"
+    "deadline": "2026-12-31"
   },
   {
     "id": "KR_EVENT_16769",
@@ -67,9 +79,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16769&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/22/xbx7ccub0dvnaicd20261222195325840.400x225.jpg",
     "publishedAt": "2026-12-23",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-01-06"
+    "deadline": "2027-01-07"
   },
   {
     "id": "KR_EVENT_16768",
@@ -79,9 +91,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16768&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/22/ehsurgibcjny4lcr20261222195232105.400x225.jpg",
     "publishedAt": "2026-12-23",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-01-06"
+    "deadline": "2027-01-07"
   },
   {
     "id": "KR_EVENT_16767",
@@ -91,9 +103,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16767&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/22/lueplxv54z1ss5sb20261222195122838.400x225.jpg",
     "publishedAt": "2026-12-23",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-01-09"
+    "deadline": "2027-01-10"
   },
   {
     "id": "KR_EVENT_16766",
@@ -103,9 +115,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16766&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/22/yjcygw1i9cmpbvj820261222194909478.400x225.jpg",
     "publishedAt": "2026-12-23",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-01-06"
+    "deadline": "2027-01-07"
   },
   {
     "id": "KR_EVENT_16765",
@@ -115,9 +127,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16765&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/22/j3xbs4qrrxp81ybl20261222194731091.400x225.png",
     "publishedAt": "2026-12-23",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-01-20"
+    "deadline": "2027-01-21"
   },
   {
     "id": "KR_EVENT_16742",
@@ -127,9 +139,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16742&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/17/lgioje8lp84hjarx20261217194753622.400x225.jpg",
     "publishedAt": "2026-12-17",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2026-12-27"
+    "deadline": "2026-12-28"
   },
   {
     "id": "KR_EVENT_16718",
@@ -139,9 +151,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16718&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/15/rwyfduxw6n4c062k20261215184632544.400x225.jpg",
     "publishedAt": "2026-12-16",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-07-23"
+    "deadline": "2027-07-24"
   },
   {
     "id": "KR_EVENT_16717",
@@ -151,9 +163,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16717&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/15/8th3v8tf38eif6wj20261215184552193.400x225.jpg",
     "publishedAt": "2026-12-16",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2026-12-30"
+    "deadline": "2026-12-31"
   },
   {
     "id": "KR_EVENT_16716",
@@ -163,9 +175,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16716&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/15/3ecsz0dvh979zc4u20261215184423101.400x225.jpg",
     "publishedAt": "2026-12-16",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-01-13"
+    "deadline": "2027-01-14"
   },
   {
     "id": "KR_EVENT_16715",
@@ -175,9 +187,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16715&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/15/dr5v4r9yhv3z3rec20261215184138990.400x225.jpg",
     "publishedAt": "2026-12-16",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2026-12-30"
+    "deadline": "2026-12-31"
   },
   {
     "id": "KR_EVENT_16714",
@@ -187,9 +199,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16714&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/15/w4bs0qrllbfs77vg20261215183645511.400x225.jpg",
     "publishedAt": "2026-12-16",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-01-13"
+    "deadline": "2027-01-14"
   },
   {
     "id": "KR_EVENT_16713",
@@ -199,9 +211,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16713&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/15/9widt4qjhlyr3e4h20261215183501863.400x225.jpg",
     "publishedAt": "2026-12-16",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-01-19"
+    "deadline": "2027-01-20"
   },
   {
     "id": "KR_EVENT_16712",
@@ -211,9 +223,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16712&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/15/hgwy7f6cl89dvyi320261215183400892.400x225.jpg",
     "publishedAt": "2026-12-16",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-06-30"
+    "deadline": "2027-07-01"
   },
   {
     "id": "KR_EVENT_16705",
@@ -223,9 +235,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16705&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/15/zgtbxfwv8kguc3j720261215144935682.400x225.jpg",
     "publishedAt": "2026-12-16",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2026-12-30"
+    "deadline": "2026-12-31"
   },
   {
     "id": "KR_EVENT_16686",
@@ -235,9 +247,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16686&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/12/702t1kzbpxlkmjks20261212175036087.400x225.jpg",
     "publishedAt": "2026-12-12",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-02-23"
+    "deadline": "2027-02-24"
   },
   {
     "id": "KR_EVENT_16639",
@@ -247,9 +259,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16639&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/08/ceikr4w4anwvr60420261208180234325.400x225.jpg",
     "publishedAt": "2026-12-09",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2027-01-27"
+    "deadline": "2027-01-28"
   },
   {
     "id": "KR_EVENT_16592",
@@ -259,9 +271,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16592&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/12/04/b70m9cdmwhi41y7e20261204102730491.400x225.jpg",
     "publishedAt": "2026-12-04",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2026-12-31"
+    "deadline": "2027-01-01"
   },
   {
     "id": "KR_EVENT_16538",
@@ -271,9 +283,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=16538&countryType=ko-KR",
     "thumbnail": "https://static.pearlcdn.com/files/portal/bdo_kr/thumbnail/2026/11/24/80k09maub4j5p4sg20261124183132800.400x225.jpg",
     "publishedAt": "2026-11-25",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2026-12-31"
+    "deadline": "2027-01-01"
   },
   {
     "id": "KR_EVENT_15957",
@@ -283,7 +295,7 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=15957&countryType=ko-KR",
     "thumbnail": "https://s1.pearlcdn.com/KR/Upload/thumbnail/2026/QM8JG2A04MCVCGXI20260728184148688.400x225.jpg",
     "publishedAt": "2026-07-29",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
     "deadline": null
   },
@@ -295,7 +307,7 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=6968&countryType=ko-KR",
     "thumbnail": "https://s1.pearlcdn.com/KR/Upload/thumbnail/2023/IZIFYFPUNJPUI58W20230712114828633.400x225.jpg",
     "publishedAt": "2026-07-17",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
     "deadline": null
   },
@@ -307,7 +319,7 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=2783&countryType=ko-KR",
     "thumbnail": "https://s1.pearlcdn.com/KR/Upload/thumbnail/2022/4KM094V3X82N5SE720220630143044011.400x225.jpg",
     "publishedAt": "2026-07-17",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
     "deadline": null
   },
@@ -319,9 +331,9 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=15131&countryType=ko-KR",
     "thumbnail": "https://s1.pearlcdn.com/KR/Upload/thumbnail/2026/BJ6J72B5KLAKYPTM20260127174532557.400x225.jpg",
     "publishedAt": "2026-07-17",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
-    "deadline": "2026-12-30"
+    "deadline": "2026-12-31"
   },
   {
     "id": "KR_EVENT_14795",
@@ -331,7 +343,7 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=14795&countryType=ko-KR",
     "thumbnail": "https://s1.pearlcdn.com/KR/Upload/thumbnail/2025/10D9XUZXBSQRWYXY20251118182438178.400x225.png",
     "publishedAt": "2026-07-17",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
     "deadline": null
   },
@@ -343,7 +355,7 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=14151&countryType=ko-KR",
     "thumbnail": "https://s1.pearlcdn.com/KR/Upload/thumbnail/2026/AZX4AKQ5L5Z8EN9B20260805100928909.400x225.jpg",
     "publishedAt": "2026-07-17",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
     "deadline": null
   },
@@ -355,7 +367,7 @@
     "url": "https://www.kr.playblackdesert.com/News/Notice/Detail?groupContentNo=13733&countryType=ko-KR",
     "thumbnail": "https://s1.pearlcdn.com/KR/Upload/thumbnail/2025/EMYV5KS2ZGA35MJP20250829171413462.400x225.jpg",
     "publishedAt": "2026-07-17",
-    "crawledAt": "2026-12-23T15:32:53Z",
+    "crawledAt": "2026-12-24T07:04:42Z",
     "isMajor": false,
     "deadline": null
   }
